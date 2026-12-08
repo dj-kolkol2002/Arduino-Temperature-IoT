@@ -8,7 +8,6 @@
 ![Language](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Sensor](https://img.shields.io/badge/Sensor-LM35-FF8C00?style=flat-square)
 ![Display](https://img.shields.io/badge/Display-LCD_16x2-2563EB?style=flat-square)
-![Simulation](https://img.shields.io/badge/Simulation-Wokwi-10B981?style=flat-square)
 ![Project](https://img.shields.io/badge/Project-Academic-52525B?style=flat-square)
 
 <img src="assets/arduino-temperature-prototype.jpg" width="600" alt="Original working Arduino Uno temperature measurement prototype with a breadboard and LCD display">
@@ -17,7 +16,7 @@
 
 **Authors:** Jakub Kołkowski and Oliver Wójcik
 
-[**Live Wokwi simulation**](https://wokwi.com/projects/418995515919479809) · [**Architecture**](#architecture) · [**Source code**](#source-code) · [**Conclusions**](#conclusions)
+[**Architecture**](#architecture) · [**Source code**](#source-code) · [**Conclusions**](#conclusions)
 
 </div>
 
@@ -27,7 +26,7 @@ This academic project focuses on the development of a simple system for visualiz
 
 The system reads an analog temperature measurement, converts it to degrees Celsius and displays the result on the LCD. The original source code also sends temperature readings to the serial monitor for debugging.
 
-> **Project scope:** This repository documents the original academic assignment and its Wokwi simulation. Although the repository name contains “IoT”, the original report does not describe Wi-Fi, MQTT, cloud services or network communication. These are not claimed as implemented features.
+> **Project scope:** This repository documents the original academic assignment. Although the repository name contains “IoT”, the original report does not describe Wi-Fi, MQTT, cloud services or network communication. These are not claimed as implemented features.
 
 ## ✨ Key capabilities
 
@@ -38,7 +37,6 @@ The system reads an analog temperature measurement, converts it to degrees Celsi
 | Visualization | 16×2 LCD driven by the LiquidCrystal library |
 | Serial monitoring | Temperature output through the serial port at 9600 baud |
 | Periodic updates | A one-second delay between measurement cycles |
-| Simulation | Wokwi project linked below |
 
 ## 🛠️ Technology stack and hardware resources
 
@@ -52,7 +50,6 @@ The system reads an analog temperature measurement, converts it to degrees Celsi
 | Resistors | Circuit components |
 | Arduino C++ | Firmware programming |
 | LiquidCrystal | LCD control library |
-| Wokwi | Online project simulation |
 
 > **Sensor identification note:** The report lists “bc457” among the hardware resources, but its conclusions and source code explicitly refer to the LM35. The code below preserves the LM35 conversion formula from the original report. The exact physical sensor model cannot be confirmed from the report alone.
 
@@ -84,18 +81,6 @@ The diagram represents the measurement and display process described by the orig
 | LCD D7 | D2 |
 
 These are the signal assignments specified in the sketch. The original report does not provide a complete electrical wiring diagram, resistor values or power-pin assignments.
-
-## 🧪 Wokwi simulation
-
-The project also has an online simulation available in Wokwi.
-
-<div align="center">
-
-[![Open in Wokwi](https://img.shields.io/badge/▶_Open_simulation-Wokwi-10B981?style=for-the-badge)](https://wokwi.com/projects/418995515919479809)
-
-</div>
-
-Open the [Wokwi project](https://wokwi.com/projects/418995515919479809) and use the simulator's start control to run the circuit. The expected behavior, based on the academic report, is temperature visualization on the LCD with serial output for debugging.
 
 <a id="source-code"></a>
 
@@ -179,7 +164,7 @@ The original working prototype is shown at the top of this README. The report de
 
 Open `firmware/TemperatureMonitor/TemperatureMonitor.ino` in Arduino IDE, select Arduino Uno and the appropriate serial port, then upload the sketch to the assembled circuit. The original report specifies signal pin assignments but does not document full wiring.
 
-Both images originate from the academic report. The Wokwi simulation is hosted externally and is linked in this README.
+Both images originate from the academic report.
 
 <a id="conclusions"></a>
 
